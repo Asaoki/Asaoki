@@ -13,10 +13,13 @@ Thine till death,
 
 The Knight of the Rueful Countenance."
 
-<a align="center" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3593157063">
-  <img src="https://github.com/Asaoki/Asaoki/blob/21461e8af618023f0d33894b05d8333fc38448c3/steamhushy.png"/>
-</a>
-<a align="center" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3565016263">
-  <img src="https://github.com/Asaoki/Asaoki/blob/21461e8af618023f0d33894b05d8333fc38448c3/horseshadow.png"/>
-</a>
+<div style="text-align: center;">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3593157063">
+    <img src="https://github.com/Asaoki/Asaoki/blob/21461e8af618023f0d33894b05d8333fc38448c3/steamhushy.png">
+  </a>
+
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3565016263">
+    <img src="https://github.com/Asaoki/Asaoki/blob/21461e8af618023f0d33894b05d8333fc38448c3/horseshadow.png">
+  </a>
+</div>
 
