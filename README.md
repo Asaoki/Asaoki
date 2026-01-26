@@ -27,16 +27,17 @@ The Knight of the Rueful Countenance."
   </a>
 </p>
 
-<p align="center">
-  <span style="
-    font-size: 9px;
-    font-style: italic;
-    opacity: 0.6;
-    letter-spacing: 0.5px;
-  ">
-    click images to view my steam workshop
-  </span>
-</p>
+Mine knightly pastimes:
+1. Jousting tournaments
+2. Performing noble deeds
+3. Steed-racing (Hobbyhorsing)
+4. DOTA 2
+
+Mine most beloved minstrels:
+1. Marilyn Manson
+2. Charli xcx
+3. WARGASM (UK)
+5. HEALTH
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=zxswiqvb34vcrln1vbbc91lqn&redirect=true">
