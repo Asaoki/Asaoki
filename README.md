@@ -37,3 +37,9 @@ The Knight of the Rueful Countenance."
     click images to view my steam workshop
   </span>
 </p>
+
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=zxswiqvb34vcrln1vbbc91lqn&redirect=true">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=zxswiqvb34vcrln1vbbc91lqn&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&bar_color=53b14f&bar_color_cover=false&mode=dark">
+  </a>
+</p>
