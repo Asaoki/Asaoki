@@ -2,7 +2,7 @@
   <img src="https://github.com/Asaoki/newrep/blob/603b44b042322247ea7885f0dadb340c3f9c5576/banner.png"/>
 </p>
 
-```yaml
+
 "Sovereign and exalted Lady. ”The pierced by the point of absence, the wounded to the heart's core, sends thee, 
 sweetest Dulcinea del Toboso, the health that he himself enjoys not. If thy beauty despises me, if thy worth is 
 not for me, if thy scorn is my affliction, though I be sufficiently long-suffering, hardly shall I endure this 
@@ -13,7 +13,7 @@ I am thine; if not, do as may be pleasing to thee; for by ending my life I shall
 Thine till death,
 
 The Knight of the Rueful Countenance."
-```
+
 
 <p align="center">
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3593157063">
