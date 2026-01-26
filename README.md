@@ -13,6 +13,25 @@ Thine till death,
 
 The Knight of the Rueful Countenance."
 
+<p align="center" style="position: relative; display: inline-block;">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3593157063">
+    <img src="https://raw.githubusercontent.com/Asaoki/Asaoki/main/steamhushy.png">
+    <span style="
+      position: absolute;
+      bottom: 6px;
+      right: 8px;
+      font-size: 10px;
+      color: rgba(255,255,255,0.8);
+      background: rgba(0,0,0,0.5);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: monospace;
+    ">
+      clickable
+    </span>
+  </a>
+</p>
+
 <p align="center">
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3593157063">
     <img src="https://raw.githubusercontent.com/Asaoki/Asaoki/main/steamhushy.png">
