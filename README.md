@@ -26,8 +26,12 @@ The Knight of the Rueful Countenance."
 </p>
 
 <p align="center">
-  <span style="font-size: 11px; opacity: 0.7; font-family: monospace;">
+  <span style="
+    font-size: 9px;
+    font-style: italic;
+    opacity: 0.6;
+    letter-spacing: 0.5px;
+  ">
     click images to view my steam workshop
   </span>
 </p>
-
