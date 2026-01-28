@@ -39,8 +39,9 @@ Mine knightly pastimes:
 Mine most beloved minstrels:
 1. Marilyn Manson
 2. Charli xcx
-3. WARGASM (UK)
-5. HEALTH
+3. Mili
+4. HEALTH
+5. MiatriSs 
 
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=zxswiqvb34vcrln1vbbc91lqn&redirect=true">
