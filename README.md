@@ -14,7 +14,7 @@ Thine till death,
 
 The Knight of the Rueful Countenance."
 
-————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
+————————————————————————————————————————————————————
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![CSharp](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
@@ -48,10 +48,10 @@ Mine knightly pastimes:
 
 Mine most beloved minstrels:
 1. HEALTH
-2. Charli xcx
+2. KMFDM
 3. Mili
 4. Marilyn Manson
-5. MiatriSs 
+5. NIN
 
 <p align="center">
   <img src="https://github.com/Asaoki/Asaoki/blob/3c546350d5c0e14b6f82d942ff5b39ac74809935/bannerdonquixote.png"/>
