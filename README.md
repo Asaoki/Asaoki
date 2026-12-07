@@ -29,16 +29,6 @@ The Knight of the Rueful Countenance."
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-Как менять внешний вид?
-В ссылке есть параметр style:
-- for-the-badge — крупные прямоугольники, как на твоём скриншоте.
-- flat — обычные небольшие бейджи.
-- flat-square — прямоугольники с острыми углами.
-- plastic — объёмный стиль.
-Мой совет: используй for-the-badge, он отлично смотрится в GitHub README.
-
-И ещё: я бы добавил отдельную категорию Database Administration, поскольку администрирование MS SQL Server — это отдельная сильная специализация, а не просто знание SQL.
-
 <p align="center">
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3593157063">
     <img src="https://raw.githubusercontent.com/Asaoki/Asaoki/main/steamhushy.png">
