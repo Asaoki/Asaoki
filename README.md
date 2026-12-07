@@ -18,6 +18,27 @@ The Knight of the Rueful Countenance."
   <img src="https://github.com/Asaoki/Asaoki/blob/3c546350d5c0e14b6f82d942ff5b39ac74809935/bannerdonquixote.png"/>
 </p>
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![CSharp](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MS SQL Server](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SSMS](https://img.shields.io/badge/SSMS-0078D4?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+Как менять внешний вид?
+В ссылке есть параметр style:
+- for-the-badge — крупные прямоугольники, как на твоём скриншоте.
+- flat — обычные небольшие бейджи.
+- flat-square — прямоугольники с острыми углами.
+- plastic — объёмный стиль.
+Мой совет: используй for-the-badge, он отлично смотрится в GitHub README.
+
+И ещё: я бы добавил отдельную категорию Database Administration, поскольку администрирование MS SQL Server — это отдельная сильная специализация, а не просто знание SQL.
+
 <p align="center">
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3593157063">
     <img src="https://raw.githubusercontent.com/Asaoki/Asaoki/main/steamhushy.png">
@@ -37,14 +58,9 @@ Mine knightly pastimes:
 4. DOTA 2
 
 Mine most beloved minstrels:
-1. Marilyn Manson
+1. HEALTH
 2. Charli xcx
 3. Mili
-4. HEALTH
+4. Marilyn Manson
 5. MiatriSs 
 
-<p align="center">
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=zxswiqvb34vcrln1vbbc91lqn&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=zxswiqvb34vcrln1vbbc91lqn&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&bar_color=53b14f&bar_color_cover=false&mode=dark">
-  </a>
-</p>
