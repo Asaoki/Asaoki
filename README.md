@@ -14,20 +14,19 @@ Thine till death,
 
 The Knight of the Rueful Countenance."
 
-<p align="center">
-  <img src="https://github.com/Asaoki/Asaoki/blob/3c546350d5c0e14b6f82d942ff5b39ac74809935/bannerdonquixote.png"/>
-</p>
+————————————————————————————————————————————————————————————————————————————————————————————————————————————————————
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![CSharp](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MS SQL Server](https://img.shields.io/badge/MS_SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![SSMS](https://img.shields.io/badge/SSMS-0078D4?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+
+Mine creations:
 
 <p align="center">
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3593157063">
@@ -54,3 +53,6 @@ Mine most beloved minstrels:
 4. Marilyn Manson
 5. MiatriSs 
 
+<p align="center">
+  <img src="https://github.com/Asaoki/Asaoki/blob/3c546350d5c0e14b6f82d942ff5b39ac74809935/bannerdonquixote.png"/>
+</p>
