@@ -26,7 +26,7 @@ The Knight of the Rueful Countenance."
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-Mine creations:
+Mine wonderous creations:
 
 <p align="center">
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3593157063">
