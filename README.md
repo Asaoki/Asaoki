@@ -14,8 +14,6 @@ Thine till death,
 
 The Knight of the Rueful Countenance."
 
-————————————————————————————————————————————————————————————
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![CSharp](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=csharp&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -26,7 +24,7 @@ The Knight of the Rueful Countenance."
 ![Visual Studio](https://img.shields.io/badge/Visual_Studio-5C2D91?style=for-the-badge&logo=visualstudio&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-Mine wonderous creations:
+## Mine wonderous creations:
 
 <p align="center">
   <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3593157063">
@@ -39,6 +37,8 @@ Mine wonderous creations:
     <img src="https://raw.githubusercontent.com/Asaoki/Asaoki/main/horseshadow.png">
   </a>
 </p>
+
+## Of Mine Own Self
 
 Mine knightly pastimes:
 1. Jousting tournaments
